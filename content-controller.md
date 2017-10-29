@@ -28,6 +28,20 @@ Restrictions:
 Response:
 ```$xslt
 HTTP/1.1 201 CREATED
+
+{
+  "id": "4c088c96-bcb0-11e7-abc4-cec278b6b50a",
+  "contentType": "Image",
+  "title": "Bebek was not so crowded",
+  "description": "https://goo.gl/XQxhTt",
+  "tags": ["Bebek", "2015", "Seaside"],
+  "date": "2017-10-28",
+  "location": {
+    "longitude": -83.6945691,
+    "latitude": 42.25475478
+  },
+  "creator": "http://example.net/api/v1/users/yasemin"
+}
 ```
 
 ### Retrieve All Contents
