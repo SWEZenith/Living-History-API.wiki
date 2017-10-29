@@ -15,7 +15,8 @@ Content-Type: application/json
   "location": {
     "longitude": -83.6945691,
     "latitude": 42.25475478
-  }
+  },
+  "creator": "http://example.net/api/v1/users/yasemin"
 }
 
 ```
@@ -52,7 +53,8 @@ HTTP/1.1 200 OK
 	"location": {
 		"longitude": -83.6945691,
 		"latitude": 42.25475478
-		}
+		},
+        "creator": "http://example.net/api/v1/users/yasemin"
 	},
 {
 	"id": "4c0891dc-bcb0-11e7-abc4-cec278b6b50a",
@@ -64,7 +66,8 @@ HTTP/1.1 200 OK
 	"location": {
 		"longitude": -83.6945691,
 		"latitude": 42.25475478
-	}
+	},
+        "creator": "http://example.net/api/v1/users/yasemin"
 }
 ]
 ```
@@ -92,16 +95,36 @@ HTTP/1.1 200 OK
 	"location": {
 		"longitude": -83.6945691,
 		"latitude": 42.25475478
-		}
+		},
+        "creator": "http://example.net/api/v1/users/yasemin"
 }
 ```
 
-### Retrieve Content 
+### Retrieve Content by Query
 Request:
 ```$xslt
-req
+GET /api/v1/contents/ HTTP/1.1
+
+Accept: application/json
+Content-Type: application/json
 ```
+
 Response:
 ```$xslt
-req
-```
+HTTP/1.1 200 OK
+
+[{
+	"id": "4c088c96-bcb0-11e7-abc4-cec278b6b50a",
+	"contentType": "Image",
+	"title": "Bebek was not so crowded",
+	"description": "https://goo.gl/XQxhTt",
+	"tags": ["Bebek", "2015", "Seaside"],
+	"date": "2017-10-28",
+	"location": {
+		"longitude": -83.6945691,
+		"latitude": 42.25475478
+		},
+        "creator": "http://example.net/api/v1/users/yasemin"
+
+}
+]
