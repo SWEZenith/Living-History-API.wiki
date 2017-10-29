@@ -103,11 +103,15 @@ HTTP/1.1 200 OK
 ### Retrieve Content by Query
 Request:
 ```$xslt
-GET /api/v1/contents/ HTTP/1.1
+GET /api/v1/contents?tags=Bebek,olddays&creator=yasemin&title=bebek&description&&.......... ???? HTTP/1.1
 
 Accept: application/json
 Content-Type: application/json
 ```
+Notes:
+* case insensitive search
+* advanced search criteria should met, search by creator is for porfolio page
+* will be discussed
 
 Response:
 ```$xslt
@@ -120,6 +124,20 @@ HTTP/1.1 200 OK
 	"description": "https://goo.gl/XQxhTt",
 	"tags": ["Bebek", "2015", "Seaside"],
 	"date": "2017-10-28",
+	"location": {
+		"longitude": -83.6945691,
+		"latitude": 42.25475478
+		},
+        "creator": "http://example.net/api/v1/users/yasemin"
+
+},
+{
+	"id": "4c088c96-bcb0-11e7-abc4-cec278b6b501",
+	"contentType": "Text",
+	"title": "We used to have an ice cream",
+	"description": "Nowadays Kadikoy is better",
+	"tags": ["Bebek", "Kadikoy", "icecream", "olddays","2015"],
+	"date": "2017-09-14",
 	"location": {
 		"longitude": -83.6945691,
 		"latitude": 42.25475478
