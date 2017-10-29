@@ -1,3 +1,17 @@
+### Create User
+
+### Retrieve All Users
+
+### Retrieve User by username
+
+### Create Content
+
+### Retrieve All Contents
+
+### Retrieve Content by ID
+
+### Retrieve Content 
+
 ### Create Annotation
 
 Request:
@@ -59,7 +73,7 @@ Host: example.org
 Accept: application/ld+json; profile="http://www.w3.org/ns/anno.jsonld"
 ```
 
-### Retrieve an Annotation
+### Retrieve an Annotation by ID
 
 Request:
 ```$xslt
