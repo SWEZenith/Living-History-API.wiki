@@ -3,3 +3,6 @@
    * [Dev Environment Setup](https://github.com/SWEZenith/Living-History-API/wiki/How-to:-Dev-Environment-Setup)
 * [Design]()
    * [API Doc](https://github.com/SWEZenith/Living-History-API/wiki/API-Doc)
+      * [user-controller](https://github.com/SWEZenith/Living-History-API/wiki/user-controller)
+      * [content-controller](https://github.com/SWEZenith/Living-History-API/wiki/content-controller)
+      * [annotation-controller](https://github.com/SWEZenith/Living-History-API/wiki/annotation-controller)
