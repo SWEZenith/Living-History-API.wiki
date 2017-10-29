@@ -67,7 +67,6 @@ HTTP/1.1 200 OK
 	}
 }
 ]
-
 ```
 
 ### Retrieve Content by ID
@@ -77,9 +76,6 @@ GET /api/v1/contents/{id} HTTP/1.1
 
 Accept: application/json
 Content-Type: application/json
-
-
-
 ```
 
 Response:
