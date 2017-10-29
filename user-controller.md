@@ -27,6 +27,15 @@ Restrictions:
 Response:
 ```$xslt
 HTTP/1.1 201 CREATED
+
+{
+  "id": "4c088c96-bcb0-11e7-abc4-cec278b6b50a",
+  "username": "ayse",
+  "password": "password1234*.!",
+  "email": "yase@mase.com",
+  "accountStatus": "CREATED",
+  "accountType": "STANDARD"
+}
 ```
 
 ### Retrieve All Users
