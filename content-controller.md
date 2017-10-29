@@ -24,13 +24,10 @@ Restrictions:
 * date format will be ISO-8601 without time
 * unique id will be created when saving - UUID is recommended
 
-
-
 Response:
 ```$xslt
 HTTP/1.1 201 CREATED
 ```
-
 
 ### Retrieve All Contents
 Request:
@@ -39,6 +36,11 @@ GET /api/v1/contents/ HTTP/1.1
 
 Accept: application/json
 Content-Type: application/json
+```
+
+Response:
+```$xslt
+HTTP/1.1 200 OK
 
 [{
 	"id": "4c088c96-bcb0-11e7-abc4-cec278b6b50a",
@@ -68,20 +70,36 @@ Content-Type: application/json
 
 ```
 
-Response:
-```$xslt
-HTTP/1.1 201 CREATED
-```
-
 ### Retrieve Content by ID
 Request:
 ```$xslt
-req
+GET /api/v1/contents/{id} HTTP/1.1
+
+Accept: application/json
+Content-Type: application/json
+
+
+
 ```
+
 Response:
 ```$xslt
-req
+HTTP/1.1 200 OK
+
+{
+	"id": "4c088c96-bcb0-11e7-abc4-cec278b6b50a",
+	"contentType": "Image",
+	"title": "Bebek was not so crowded",
+	"description": "https://goo.gl/XQxhTt",
+	"tags": ["Bebek", "2015", "Seaside"],
+	"date": "2017-10-28",
+	"location": {
+		"longitude": -83.6945691,
+		"latitude": 42.25475478
+		}
+}
 ```
+
 ### Retrieve Content 
 Request:
 ```$xslt
