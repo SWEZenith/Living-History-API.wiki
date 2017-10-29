@@ -36,6 +36,10 @@ GET /api/v1/users/ HTTP/1.1
 
 Accept: application/json
 Content-Type: application/json
+```
+Response:
+```$xslt
+HTTP/1.1 200 OK
 
 [{
 	"id": "4c088c96-bcb0-11e7-abc4-cec278b6b50a",
@@ -52,10 +56,6 @@ Content-Type: application/json
 	"accountStatus": "ACTIVE",
 	"accountType": "STANDARD"
 }]
-```
-Response:
-```$xslt
-HTTP/1.1 200 OK
 ```
 
 ### Retrieve User by username
